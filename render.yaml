@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: photoprism-wedding
+    env: docker
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: PHOTOPRISM_ADMIN_PASSWORD
+        value: wedding123
+      - key: PHOTOPRISM_AUTH_MODE
+        value: password
+      - key: PHOTOPRISM_DETECT_FACES
+        value: "true"
+      - key: PHOTOPRISM_WORKERS
+        value: "2"
+    ports:
+      - 2342
